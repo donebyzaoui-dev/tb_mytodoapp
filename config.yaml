@@ -1,0 +1,5 @@
+id: QmXYitbssPoYXW4itZycpzvhEJox8vgpasFfpDirbTyPnx
+name: mytodoapp
+description: To-do list web app
+notification:
+    email: ""
